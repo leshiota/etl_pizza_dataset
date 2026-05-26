@@ -1,0 +1,3 @@
+input_path: ../data/raw/sales.csv
+silver_path: ../data/silver/
+gold_path: ../data/gold/summary/
